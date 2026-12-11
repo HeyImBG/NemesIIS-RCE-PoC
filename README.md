@@ -40,8 +40,8 @@ Zafiyet, IIS ve ASP.NET mimarisindeki üç farklı mantık hatasının (Gadget) 
 Araç sadece Python standart kütüphanelerini kullanır. Harici bir kütüphane yüklemenize gerek yoktur.
 
 ```bash
-git clone https://github.com/ahmedeaygoren/nemesiis-poc.git
-cd nemesiis-poc
+git clone https://github.com/ahmedeaygoren/NemesIIS-RCE-PoC
+cd NemesIIS-RCE-PoC
 python exploit.py --host 192.168.74.148 --cmd whoami
 ```
 Çıktı:
